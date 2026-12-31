@@ -6,24 +6,24 @@
     pt: {
       hero_greeting: "Oi, eu sou o", hero_role: "AI Cloud Security Engineer em formação",
       hero_edu: "Engenharia da Computação e Inteligência Artificial — Universidade Federal de São João del-Rei (UFSJ)",
-      hero_meta: "Minas Gerais, Brasil · Inglês (Avançado)",
+      hero_meta: "Minas Gerais, Brasil · Inglês (Avançado)", hero_seeking: "Busco oportunidade em Cloud/AI Security", hero_cv: "Baixar currículo (PDF)",
       sec_01_eyebrow: "01 · Projetos", sec_01_title: "Projetos principais",
       sec_01_sub: "Clique em um projeto para ver a explicação detalhada e a imagem do sistema.",
-      proj1_cat: "Pesquisa Científica", proj1_title: "SIGT-5G/ORAN — Redes 5G, Open RAN e V2X",
+      proj1_cat: "Pesquisa Científica", proj1_title: "Iniciação Científica — SIGT-5G/ORAN (Redes 5G, Open RAN e V2X)",
       proj1_desc: "Iniciação científica na UFSJ com análise de dados em Python, confiabilidade e segurança de sistemas conectados de tráfego inteligente.",
       proj2_cat: "SaaS & Impacto Real", proj2_metric: "≈ R$ 1,9M movimentados em 2026",
       proj2_title: "Plataformas SaaS de Gestão para Agricultura Local",
       proj2_desc: "Dois softwares de venda e gestão operacional somando aproximadamente R$ 1,5M em um e R$ 400 mil no outro em 2026.",
-      proj3_cat: "Cloud & AI Security", proj3_title: "Laboratório de Segurança em Cloud e Pipelines de IA",
+      proj3_cat: "Cloud & AI Security", proj3_title: "Laboratório de Segurança em Cloud e Pipelines de IA (em andamento)",
       proj3_desc: "Estudos práticos de fundamentos em nuvem (AWS/Azure), segurança de APIs, DevSecOps e proteção de pipelines MLOps.",
       proj_cta: "Ver detalhes →", proj_more_btn: "Ver todos os projetos →", proj_less_btn: "Ocultar projetos extras ↑",
       mini1_title: "Automação de Dados e Operação Omnichannel", mini1_desc: "Fluxos de controle operacional, indicadores e mitigação de risco em ambiente digital.",
       mini2_title: "Simulações de Rede no Cisco Packet Tracer", mini2_desc: "Topologias base para roteamento, segmentação e análise de tráfego em redes de computadores.",
       sec_02_eyebrow: "02 · Idiomas", sec_02_title: "Idiomas", lang_pt_name: "Português", lang_pt_level: "Fluente / Nativo", lang_en_name: "Inglês", lang_en_level: "Avançado",
       sec_03_eyebrow: "03 · Sobre mim", sec_03_title: "Resumo",
-      about_p1: "Sou estudante de Engenharia da Computação e Inteligência Artificial na UFSJ, com formação técnica e experiência em programação, análise de dados, automação e sistemas conectados. Decidi direcionar minha carreira para AI Cloud Security: a segurança de sistemas de inteligência artificial em nuvem, protegendo modelos, dados, APIs e a infraestrutura onde eles rodam.",
-      about_p2: "Atualmente participo de iniciação científica na UFSJ no projeto SIGT-5G/ORAN, com redes 5G, Open RAN e sistemas inteligentes de tráfego (V2X), trabalhando com análise de dados e a confiabilidade de sistemas conectados. Também atuo com análise de dados e automação em ambiente digital.",
-      about_p3: "Minha base técnica inclui Python, C++, algoritmos, desenvolvimento de software, redes de computadores e análise de dados. Meu foco de estudo é cloud computing e segurança: fundamentos de nuvem (AWS/Azure), segurança de aplicações e APIs, DevSecOps e segurança de pipelines de machine learning (MLOps Security). Busco oportunidades de estágio, pesquisa e projetos em AI Cloud Security, segurança da informação e engenharia de IA.",
+      about_p1: "Direciono minha carreira para AI Cloud Security: a segurança de sistemas de inteligência artificial em nuvem, protegendo modelos, dados, APIs e a infraestrutura onde eles rodam.",
+      about_p2: "Minha base técnica inclui Python, C++, algoritmos, redes de computadores e análise de dados; meu foco de estudo é cloud computing e segurança (AWS/Azure, segurança de APIs, DevSecOps e MLOps Security).",
+      about_p3: "",
       sec_04_eyebrow: "04 · Skills & Ferramentas", sec_04_title: "Ferramentas e autoavaliação",
       sec_04_sub: "Clique em qualquer ferramenta para ver nível de domínio, fundamentos e projeto relacionado.",
       skills_grp1: "Base atual & uso diário", skills_grp2: "Foco de estudo (Cloud & AI Security)",
@@ -37,12 +37,12 @@
       exp1_date: "abr 2026 – Presente", exp1_role: "Iniciação Científica · 5G, Open RAN e Sistemas Inteligentes de Tráfego (V2X)",
       exp1_desc: "Pesquisa no projeto SIGT-5G/ORAN, com redes 5G, Open RAN e sistemas inteligentes de tráfego (V2X). Trabalho com análise de dados, Python e confiabilidade e segurança de sistemas conectados.",
       exp2_date: "mar 2024 – Presente", exp2_role: "Analista de Planejamento e Dados",
-      exp2_desc: "Análise de dados e automação em ambiente digital, com gestão de operação omnichannel, expansão internacional e parcerias. Experiência com sistemas, dados e controle operacional, com olhar para risco e confiabilidade.",
+      exp2_desc: "Analiso dados e automatizo rotinas em ambiente digital; gerencio a operação omnichannel, a expansão internacional e parcerias, com controle operacional de sistemas e dados e olhar para risco e confiabilidade.",
       exp3_date: "dez 2024 – mar 2025", exp3_role: "Instrutor de Programação",
       exp3_desc: "Instrutor de programação, ensinando lógica, algoritmos e desenvolvimento de software para alunos de diferentes idades.",
       exp4_date: "jan 2023 – dez 2023", exp4_role: "Líder Business and Services",
       exp4_desc: "Experiência profissional internacional, com liderança de serviços, atendimento e operação técnica em inglês.",
-      exp5_date: "mar 2021 – ago 2022", exp5_role: "Técnico",
+      exp5_date: "mar 2021 – ago 2022", exp5_role: "Estágio Técnico",
       exp5_desc: "Estágio técnico com desenho e projetos, relatórios, SAP e serviços em unidades hidráulicas, pneumáticas e sondas eletromagnéticas. Base técnica e disciplina industrial.",
       sec_07_eyebrow: "07 · Formação", sec_07_title: "Formação acadêmica",
       edu1_date: "mar 2026 – dez 2029", edu1_role: "Engenharia da Computação e Inteligência Artificial",
@@ -53,24 +53,24 @@
     en: {
       hero_greeting: "Hi, I'm", hero_role: "Aspiring AI Cloud Security Engineer",
       hero_edu: "Computer Engineering and Artificial Intelligence — Federal University of São João del-Rei (UFSJ)",
-      hero_meta: "Minas Gerais, Brazil · English (Advanced)",
+      hero_meta: "Minas Gerais, Brazil · English (Advanced)", hero_seeking: "Seeking an opportunity in Cloud/AI Security", hero_cv: "Download CV (PDF)",
       sec_01_eyebrow: "01 · Projects", sec_01_title: "Featured projects",
       sec_01_sub: "Click a project to view the detailed explanation and system image.",
-      proj1_cat: "Scientific Research", proj1_title: "SIGT-5G/ORAN — 5G, Open RAN & V2X Networks",
+      proj1_cat: "Scientific Research", proj1_title: "Undergraduate Research — SIGT-5G/ORAN (5G, Open RAN & V2X)",
       proj1_desc: "Undergraduate research at UFSJ focusing on Python data analysis, reliability, and security of connected intelligent traffic systems.",
       proj2_cat: "SaaS & Real Impact", proj2_metric: "≈ R$ 1.9M processed in 2026",
       proj2_title: "SaaS Management Platforms for Local Farming",
       proj2_desc: "Two sales and operations management platforms totaling approximately R$ 1.5M in one and R$ 400K in the other in 2026.",
-      proj3_cat: "Cloud & AI Security", proj3_title: "Cloud Security & AI Pipelines Lab",
+      proj3_cat: "Cloud & AI Security", proj3_title: "Cloud Security & AI Pipelines Lab (in progress)",
       proj3_desc: "Hands-on study of cloud fundamentals (AWS/Azure), API security, DevSecOps, and MLOps pipeline protection.",
       proj_cta: "View details →", proj_more_btn: "View all projects →", proj_less_btn: "Hide extra projects ↑",
       mini1_title: "Data Automation & Omnichannel Operations", mini1_desc: "Operational control workflows, KPI tracking, and risk mitigation in digital environments.",
       mini2_title: "Network Simulations in Cisco Packet Tracer", mini2_desc: "Baseline topologies for routing, segmentation, and traffic analysis in computer networks.",
       sec_02_eyebrow: "02 · Languages", sec_02_title: "Languages", lang_pt_name: "Portuguese", lang_pt_level: "Fluent / Native", lang_en_name: "English", lang_en_level: "Advanced",
       sec_03_eyebrow: "03 · About", sec_03_title: "Summary",
-      about_p1: "I am a Computer Engineering and Artificial Intelligence student at UFSJ, with a technical background and experience in programming, data analysis, automation, and connected systems. I decided to steer my career toward AI Cloud Security: securing cloud-based AI systems by protecting models, data, APIs, and the infrastructure they run on.",
-      about_p2: "I currently participate in undergraduate research at UFSJ on the SIGT-5G/ORAN project, working with 5G networks, Open RAN, and intelligent traffic systems (V2X), focusing on data analysis and the reliability of connected systems. I also work with data analysis and automation in digital environments.",
-      about_p3: "My technical foundation includes Python, C++, algorithms, software development, computer networks, and data analysis. My study focus is cloud computing and security: cloud fundamentals (AWS/Azure), application and API security, DevSecOps, and machine learning pipeline security (MLOps Security). I seek internship, research, and project opportunities in AI Cloud Security, information security, and AI engineering.",
+      about_p1: "I am steering my career toward AI Cloud Security: securing cloud-based AI systems by protecting models, data, APIs, and the infrastructure they run on.",
+      about_p2: "My technical foundation includes Python, C++, algorithms, computer networks, and data analysis; my study focus is cloud computing and security (AWS/Azure, API security, DevSecOps, and MLOps Security).",
+      about_p3: "",
       sec_04_eyebrow: "04 · Skills & Tools", sec_04_title: "Tools and self-assessment",
       sec_04_sub: "Click any tool to view proficiency level, fundamentals, and related project.",
       skills_grp1: "Current foundation & daily use", skills_grp2: "Study focus (Cloud & AI Security)",
@@ -84,12 +84,12 @@
       exp1_date: "Apr 2026 – Present", exp1_role: "Undergraduate Research · 5G, Open RAN & Intelligent Traffic Systems (V2X)",
       exp1_desc: "Research on the SIGT-5G/ORAN project covering 5G networks, Open RAN, and V2X intelligent traffic systems. Data analysis, Python, and reliability and security of connected systems.",
       exp2_date: "Mar 2024 – Present", exp2_role: "Planning and Data Analyst",
-      exp2_desc: "Data analysis and automation in digital environments, managing omnichannel operations, international expansion, and partnerships with a focus on risk and reliability.",
+      exp2_desc: "I analyze data and automate routines in digital environments; I manage omnichannel operations, international expansion, and partnerships, with operational control of systems and data and a focus on risk and reliability.",
       exp3_date: "Dec 2024 – Mar 2025", exp3_role: "Programming Instructor",
       exp3_desc: "Taught programming logic, algorithms, and software development to students of different age groups.",
       exp4_date: "Jan 2023 – Dec 2023", exp4_role: "Business and Services Lead",
       exp4_desc: "International professional experience leading services, customer support, and technical operations in English.",
-      exp5_date: "Mar 2021 – Aug 2022", exp5_role: "Technician",
+      exp5_date: "Mar 2021 – Aug 2022", exp5_role: "Technical Internship",
       exp5_desc: "Technical internship covering drawings and projects, reporting, SAP, and servicing hydraulic, pneumatic, and electromagnetic probe units.",
       sec_07_eyebrow: "07 · Education", sec_07_title: "Education",
       edu1_date: "Mar 2026 – Dec 2029", edu1_role: "Computer Engineering and Artificial Intelligence",
@@ -103,14 +103,14 @@
   // Envie a capa para imagens/projetos/<projeto>/capa.png (ver README).
   const projectsData = {
     sigt5g: { img: "imagens/projetos/sigt-5g-oran/capa.png",
-      pt: { cat: "Pesquisa Científica", title: "SIGT-5G/ORAN — Redes 5G, Open RAN e V2X", metric: "", desc: "Pesquisa de iniciação científica na UFSJ voltada à análise de dados, confiabilidade e segurança de sistemas conectados de tráfego inteligente (V2X) sobre redes 5G e arquitetura Open RAN, usando Python." },
-      en: { cat: "Scientific Research", title: "SIGT-5G/ORAN — 5G, Open RAN & V2X Networks", metric: "", desc: "Undergraduate research at UFSJ focused on data analysis, reliability, and security of connected intelligent traffic systems (V2X) over 5G networks and Open RAN architecture using Python." } },
+      pt: { cat: "Pesquisa Científica", title: "Iniciação Científica — SIGT-5G/ORAN (Redes 5G, Open RAN e V2X)", metric: "", desc: "<strong>Problema:</strong> confiabilidade e segurança de sistemas conectados de tráfego inteligente (V2X) sobre redes 5G e arquitetura Open RAN.<br><br><strong>O que eu fiz:</strong> pesquisa de iniciação científica na UFSJ com análise de dados, utilizando Python e SUMO.<br><br><strong>Tecnologias:</strong> Python, SUMO, redes 5G, Open RAN e V2X.<br><br><strong>Resultado:</strong> pesquisa em andamento na UFSJ.<br><br><strong>Print ou link:</strong> imagem do projeto abaixo." },
+      en: { cat: "Scientific Research", title: "Undergraduate Research — SIGT-5G/ORAN (5G, Open RAN & V2X)", metric: "", desc: "<strong>Problem:</strong> reliability and security of connected intelligent traffic systems (V2X) over 5G networks and Open RAN architecture.<br><br><strong>What I did:</strong> undergraduate research at UFSJ with data analysis, using Python and SUMO.<br><br><strong>Technologies:</strong> Python, SUMO, 5G networks, Open RAN, and V2X.<br><br><strong>Result:</strong> ongoing research at UFSJ.<br><br><strong>Screenshot or link:</strong> project image below." } },
     saasagro: { img: "imagens/projetos/saas-agro-associacao/capa.png",
-      pt: { cat: "SaaS & Impacto Real", title: "Plataformas SaaS de Gestão para Agricultura Local", metric: "≈ R$ 1,9M movimentados em 2026", desc: "Dois softwares de venda e gestão operacional desenvolvidos para operação real de produtores e vendas associadas, somando aproximadamente R$ 1,5M em um sistema e R$ 400 mil no outro em 2026." },
-      en: { cat: "SaaS & Real Impact", title: "SaaS Management Platforms for Local Farming", metric: "≈ R$ 1.9M processed in 2026", desc: "Two sales and operations management platforms built for real producer association workflows, totaling approximately R$ 1.5M in one platform and R$ 400K in the other in 2026." } },
+      pt: { cat: "SaaS & Impacto Real", title: "Plataformas SaaS de Gestão para Agricultura Local", metric: "≈ R$ 1,9M movimentados em 2026", desc: "<strong>Problema:</strong> venda e gestão operacional de produtores e vendas associadas na agricultura local.<br><br><strong>O que eu fiz:</strong> desenvolvimento de dois softwares SaaS de venda e gestão operacional para operação real.<br><br><strong>Tecnologias:</strong> plataformas SaaS de venda e gestão operacional.<br><br><strong>Resultado:</strong> aproximadamente R$ 1,5M movimentados em um sistema e R$ 400 mil no outro em 2026, totalizando cerca de R$ 1,9M.<br><br><strong>Print ou link:</strong> imagem do sistema abaixo." },
+      en: { cat: "SaaS & Real Impact", title: "SaaS Management Platforms for Local Farming", metric: "≈ R$ 1.9M processed in 2026", desc: "<strong>Problem:</strong> sales and operations management for producers and associated sales in local farming.<br><br><strong>What I did:</strong> built two SaaS sales and operations management platforms for real workflows.<br><br><strong>Technologies:</strong> SaaS sales and operations management platforms.<br><br><strong>Result:</strong> approximately R$ 1.5M processed in one platform and R$ 400K in the other in 2026, totaling about R$ 1.9M.<br><br><strong>Screenshot or link:</strong> system image below." } },
     cloudsec: { img: "imagens/projetos/ai-cloud-security-lab/capa.png",
-      pt: { cat: "Cloud & AI Security", title: "Laboratório de Segurança em Cloud e Pipelines de IA", metric: "", desc: "Ambiente contínuo de estudos práticos em fundamentos de nuvem (AWS/Azure), segurança de APIs, DevSecOps e proteção de pipelines de machine learning (MLOps Security)." },
-      en: { cat: "Cloud & AI Security", title: "Cloud Security & AI Pipelines Lab", metric: "", desc: "Ongoing hands-on lab covering cloud fundamentals (AWS/Azure), API security, DevSecOps, and machine learning pipeline protection (MLOps Security)." } }
+      pt: { cat: "Cloud & AI Security", title: "Laboratório de Segurança em Cloud e Pipelines de IA (em andamento)", metric: "", desc: "<strong>Problema:</strong> construir base sólida em segurança de nuvem e de pipelines de IA.<br><br><strong>O que eu fiz:</strong> estudos práticos contínuos de fundamentos de nuvem (AWS/Azure), segurança de APIs, DevSecOps e proteção de pipelines de machine learning. Projeto em andamento, ainda sem repositório público concreto.<br><br><strong>Tecnologias:</strong> AWS, Microsoft Azure, segurança de APIs, DevSecOps e MLOps Security.<br><br><strong>Resultado:</strong> em andamento.<br><br><strong>Print ou link:</strong> imagem do projeto abaixo." },
+      en: { cat: "Cloud & AI Security", title: "Cloud Security & AI Pipelines Lab (in progress)", metric: "", desc: "<strong>Problem:</strong> building a solid foundation in cloud and AI pipeline security.<br><br><strong>What I did:</strong> ongoing hands-on study of cloud fundamentals (AWS/Azure), API security, DevSecOps, and machine learning pipeline protection. Project in progress, with no concrete public repository yet.<br><br><strong>Technologies:</strong> AWS, Microsoft Azure, API security, DevSecOps, and MLOps Security.<br><br><strong>Result:</strong> in progress.<br><br><strong>Screenshot or link:</strong> project image below." } }
   };
 
   const skillsData = {
@@ -136,8 +136,8 @@
     ],
     focus: [
       { name: "AWS", logo: "icones/instituicoes/aws.svg",
-        pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "IAM, VPC, S3, segurança compartilhada e arquitetura base para cargas de IA em nuvem.", project: "Laboratório de Segurança em Cloud e Pipelines de IA." },
-        en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "IAM, VPC, S3, shared responsibility model, and core architecture for cloud AI workloads.", project: "Cloud Security & AI Pipelines Lab." } },
+        pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "IAM, VPC, S3, segurança compartilhada e arquitetura base para cargas de IA em nuvem.", project: "Laboratório de Segurança em Cloud e Pipelines de IA (em andamento)." },
+        en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "IAM, VPC, S3, shared responsibility model, and core architecture for cloud AI workloads.", project: "Cloud Security & AI Pipelines Lab (in progress)." } },
       { name: "Microsoft Azure", logo: "icones/instituicoes/azure.svg",
         pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "Fundamentos de nuvem, identidade, governança e segurança de recursos.", project: "Preparação para AZ-900 e arquitetura multi-cloud." },
         en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "Cloud fundamentals, identity, governance, and resource security.", project: "AZ-900 preparation and multi-cloud foundations." } },
@@ -151,8 +151,8 @@
         pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "Autenticação, autorização, validação de entrada, rate limit e proteção de endpoints de IA.", project: "Estudos de exposição segura de modelos via API." },
         en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "Authentication, authorization, input validation, rate limiting, and AI endpoint protection.", project: "Secure model-serving API studies." } },
       { name: "MLOps Security", logo: "icones/instituicoes/isc2.svg",
-        pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "Segurança de dados de treino, integridade de modelos, pipelines CI/CD e DevSecOps.", project: "Laboratório de Segurança em Cloud e Pipelines de IA." },
-        en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "Training data security, model integrity, CI/CD pipelines, and DevSecOps.", project: "Cloud Security & AI Pipelines Lab." } }
+        pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "Segurança de dados de treino, integridade de modelos, pipelines CI/CD e DevSecOps.", project: "Laboratório de Segurança em Cloud e Pipelines de IA (em andamento)." },
+        en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "Training data security, model integrity, CI/CD pipelines, and DevSecOps.", project: "Cloud Security & AI Pipelines Lab (in progress)." } }
     ]
   };
 
@@ -284,7 +284,7 @@
     const metricEl = document.getElementById("pm-metric");
     if (data.metric) { metricEl.textContent = data.metric; metricEl.hidden = false; }
     else { metricEl.hidden = true; }
-    document.getElementById("pm-desc").textContent = data.desc;
+    document.getElementById("pm-desc").innerHTML = data.desc;
     const img = document.getElementById("pm-img");
     const fallback = document.getElementById("pm-img-fallback");
     img.style.display = "block";

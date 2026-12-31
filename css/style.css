@@ -103,3 +103,7 @@ a:hover{text-decoration:underline}
   .cert-actions{align-items:flex-start}
   .modal{padding:23px 19px}
 }
+.hero-seeking{margin:0 auto 12px;color:var(--accent);font-weight:600}
+.hero-cta-wrap{margin:0 auto 16px}
+.hero-cv-btn{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:5px 16px;text-decoration:none;font-size:15px}
+.hero-cv-btn:hover{background:var(--accent);color:#fff}

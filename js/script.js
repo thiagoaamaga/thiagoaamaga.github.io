@@ -51,7 +51,7 @@
       img_fallback_prefix: "Adicione a imagem em: "
     },
     en: {
-      hero_greeting: "Hi! I'm", hero_role: "Aspiring AI Cloud Security Engineer",
+      hero_greeting: "Hi, I'm", hero_role: "Aspiring AI Cloud Security Engineer",
       hero_edu: "Computer Engineering and Artificial Intelligence — Federal University of São João del-Rei (UFSJ)",
       hero_meta: "Minas Gerais, Brazil · English (Advanced)",
       sec_01_eyebrow: "01 · Projects", sec_01_title: "Featured projects",
@@ -99,15 +99,16 @@
     }
   };
 
-  // Imagens dos projetos: substitua os arquivos nestes caminhos no GitHub (ver README).
+  // Imagens dos projetos: cada projeto tem sua pasta dedicada.
+  // Envie a capa para imagens/projetos/<projeto>/capa.png (ver README).
   const projectsData = {
-    sigt5g: { img: "imagens/projetos/sigt-5g-oran.png",
+    sigt5g: { img: "imagens/projetos/sigt-5g-oran/capa.png",
       pt: { cat: "Pesquisa Científica", title: "SIGT-5G/ORAN — Redes 5G, Open RAN e V2X", metric: "", desc: "Pesquisa de iniciação científica na UFSJ voltada à análise de dados, confiabilidade e segurança de sistemas conectados de tráfego inteligente (V2X) sobre redes 5G e arquitetura Open RAN, usando Python." },
       en: { cat: "Scientific Research", title: "SIGT-5G/ORAN — 5G, Open RAN & V2X Networks", metric: "", desc: "Undergraduate research at UFSJ focused on data analysis, reliability, and security of connected intelligent traffic systems (V2X) over 5G networks and Open RAN architecture using Python." } },
-    saasagro: { img: "imagens/projetos/saas-agro-associacao.png",
+    saasagro: { img: "imagens/projetos/saas-agro-associacao/capa.png",
       pt: { cat: "SaaS & Impacto Real", title: "Plataformas SaaS de Gestão para Agricultura Familiar", metric: "≈ R$ 1,9M movimentados em 2026", desc: "Dois softwares de venda e gestão operacional desenvolvidos para operação real de produtores e vendas associadas, somando aproximadamente R$ 1,5M em um sistema e R$ 400 mil no outro em 2026." },
       en: { cat: "SaaS & Real Impact", title: "SaaS Management Platforms for Family Farming", metric: "≈ R$ 1.9M processed in 2026", desc: "Two sales and operations management platforms built for real producer association workflows, totaling approximately R$ 1.5M in one platform and R$ 400K in the other in 2026." } },
-    cloudsec: { img: "imagens/projetos/ai-cloud-security-lab.png",
+    cloudsec: { img: "imagens/projetos/ai-cloud-security-lab/capa.png",
       pt: { cat: "Cloud & AI Security", title: "Laboratório de Segurança em Cloud e Pipelines de IA", metric: "", desc: "Ambiente contínuo de estudos práticos em fundamentos de nuvem (AWS/Azure), segurança de APIs, DevSecOps e proteção de pipelines de machine learning (MLOps Security)." },
       en: { cat: "Cloud & AI Security", title: "Cloud Security & AI Pipelines Lab", metric: "", desc: "Ongoing hands-on lab covering cloud fundamentals (AWS/Azure), API security, DevSecOps, and machine learning pipeline protection (MLOps Security)." } }
   };
@@ -126,18 +127,18 @@
       { name: "Linux", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
         pt: { level: "Básico–Intermediário", group: "Base atual & uso diário", fundamentals: "Terminal, permissões de arquivos, gerenciamento de processos e ambiente para redes/cloud.", project: "Laboratórios de estudos em redes e segurança." },
         en: { level: "Basic–Intermediate", group: "Current foundation & daily use", fundamentals: "CLI usage, file permissions, process management, and networking/cloud environments.", project: "Networking and security study labs." } },
-      { name: "Excel", logo: "https://api.iconify.design/vscode-icons/file-type-excel.svg",
+      { name: "Excel", logo: "icones/instituicoes/formacao-tecnica.svg",
         pt: { level: "Avançado", group: "Base atual & uso diário", fundamentals: "Fórmulas avançadas, análise de dados, consolidação de indicadores e controle operacional.", project: "Análise de dados e planejamento na Eagle Labs, Inc." },
         en: { level: "Advanced", group: "Current foundation & daily use", fundamentals: "Advanced formulas, data analysis, KPI consolidation, and operational tracking.", project: "Data analysis and planning at Eagle Labs, Inc." } },
-      { name: "Cisco Packet Tracer", logo: "https://api.iconify.design/simple-icons/cisco.svg?color=%231D4ED8",
+      { name: "Cisco Packet Tracer", logo: "icones/instituicoes/cisco.svg",
         pt: { level: "Básico–Intermediário", group: "Base atual & uso diário", fundamentals: "Topologias de rede, endereçamento IP, roteamento básico e análise de tráfego.", project: "Certificação Getting Started with Cisco Packet Tracer e simulações base." },
         en: { level: "Basic–Intermediate", group: "Current foundation & daily use", fundamentals: "Network topologies, IP addressing, basic routing, and traffic analysis.", project: "Getting Started with Cisco Packet Tracer certification and base labs." } }
     ],
     focus: [
-      { name: "AWS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg",
+      { name: "AWS", logo: "icones/instituicoes/aws.svg",
         pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "IAM, VPC, S3, segurança compartilhada e arquitetura base para cargas de IA em nuvem.", project: "Laboratório de Segurança em Cloud e Pipelines de IA." },
         en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "IAM, VPC, S3, shared responsibility model, and core architecture for cloud AI workloads.", project: "Cloud Security & AI Pipelines Lab." } },
-      { name: "Microsoft Azure", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg",
+      { name: "Microsoft Azure", logo: "icones/instituicoes/azure.svg",
         pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "Fundamentos de nuvem, identidade, governança e segurança de recursos.", project: "Preparação para AZ-900 e arquitetura multi-cloud." },
         en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "Cloud fundamentals, identity, governance, and resource security.", project: "AZ-900 preparation and multi-cloud foundations." } },
       { name: "Docker", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
@@ -149,29 +150,48 @@
       { name: "FastAPI / APIs Security", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg",
         pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "Autenticação, autorização, validação de entrada, rate limit e proteção de endpoints de IA.", project: "Estudos de exposição segura de modelos via API." },
         en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "Authentication, authorization, input validation, rate limiting, and AI endpoint protection.", project: "Secure model-serving API studies." } },
-      { name: "MLOps Security", logo: "https://api.iconify.design/lucide/shield-check.svg?color=%231D4ED8",
+      { name: "MLOps Security", logo: "icones/instituicoes/isc2.svg",
         pt: { level: "Em estudo", group: "Foco de estudo (Cloud & AI Security)", fundamentals: "Segurança de dados de treino, integridade de modelos, pipelines CI/CD e DevSecOps.", project: "Laboratório de Segurança em Cloud e Pipelines de IA." },
         en: { level: "Studying", group: "Study focus (Cloud & AI Security)", fundamentals: "Training data security, model integrity, CI/CD pipelines, and DevSecOps.", project: "Cloud Security & AI Pipelines Lab." } }
     ]
   };
 
-  // Certificados: o PDF de cada um deve ser enviado para certificados/ com o nome abaixo (ver README).
-  // "Ver certificado" abre o visualizador embutido (iframe) + link direto para o PDF; a validação externa é mantida.
+  /* ======================================================================
+     CERTIFICADOS — como adicionar um certificado novo no futuro:
+     1) Crie a pasta dedicada do certificado:  certificados/<nome-do-certificado>/
+        (no GitHub: Add file > Create new file, nomeando o arquivo como
+         certificados/<nome-do-certificado>/.gitkeep)
+     2) Envie o PDF para dentro dessa pasta com o nome exato: certificado.pdf
+        (resultado: certificados/<nome-do-certificado>/certificado.pdf)
+     3) Envie o ícone da instituição para: icones/instituicoes/<instituicao>.svg
+        (se a instituição já tiver ícone nessa pasta, reaproveite o arquivo)
+     4) Copie uma entrada das listas abaixo (completedCerts ou roadmapCerts)
+        e mude: title, issuer, logo (icones/instituicoes/<instituicao>.svg),
+        pdf (certificados/<nome-do-certificado>/certificado.pdf),
+        externalUrl e, no roadmap, category ("base" | "cloud" | "security").
+     Modelo de entrada:
+       { title: "Nome do Certificado", issuer: "Instituição",
+         logo: "icones/instituicoes/<instituicao>.svg",
+         pdf: "certificados/<nome-do-certificado>/certificado.pdf",
+         externalUrl: "https://link-de-validacao" },
+     "Ver certificado" abre o visualizador embutido (iframe) + link direto
+     para o PDF na pasta dedicada; a validação externa é mantida.
+     ====================================================================== */
   const completedCerts = [
-    { title: "Getting Started with Cisco Packet Tracer", issuer: "Cisco Networking Academy", logo: "https://api.iconify.design/simple-icons/cisco.svg?color=%231D4ED8", pdf: "certificados/cisco-packet-tracer.pdf", externalUrl: "https://www.netacad.com/" },
-    { title: "Inglês Especializado", issuer: "Certificação de Idiomas", logo: "https://api.iconify.design/lucide/languages.svg?color=%231D4ED8", pdf: "certificados/ingles-especializado.pdf", externalUrl: "https://www.linkedin.com/in/thiagoaamaga" },
-    { title: "Excel Avançado", issuer: "Formação Técnica", logo: "https://api.iconify.design/vscode-icons/file-type-excel.svg", pdf: "certificados/excel-avancado.pdf", externalUrl: "https://www.linkedin.com/in/thiagoaamaga" }
+    { title: "Getting Started with Cisco Packet Tracer", issuer: "Cisco Networking Academy", logo: "icones/instituicoes/cisco.svg", pdf: "certificados/cisco-packet-tracer/certificado.pdf", externalUrl: "https://www.netacad.com/" },
+    { title: "Inglês Especializado", issuer: "Certificação de Idiomas", logo: "icones/instituicoes/idiomas.svg", pdf: "certificados/ingles-especializado/certificado.pdf", externalUrl: "https://www.linkedin.com/in/thiagoaamaga" },
+    { title: "Excel Avançado", issuer: "Formação Técnica", logo: "icones/instituicoes/formacao-tecnica.svg", pdf: "certificados/excel-avancado/certificado.pdf", externalUrl: "https://www.linkedin.com/in/thiagoaamaga" }
   ];
 
   const roadmapCerts = [
-    { title: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services (AWS)", category: "cloud", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg", pdf: "certificados/aws-cloud-practitioner.pdf", externalUrl: "https://aws.amazon.com/certification/certified-cloud-practitioner/" },
-    { title: "Microsoft Azure Fundamentals (AZ-900)", issuer: "Microsoft", category: "cloud", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg", pdf: "certificados/azure-az-900.pdf", externalUrl: "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/" },
-    { title: "AWS Certified AI Practitioner", issuer: "Amazon Web Services (AWS)", category: "cloud", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg", pdf: "certificados/aws-ai-practitioner.pdf", externalUrl: "https://aws.amazon.com/certification/certified-ai-practitioner/" },
-    { title: "Anthropic Claude Certification", issuer: "Anthropic", category: "base", logo: "https://api.iconify.design/simple-icons/anthropic.svg?color=%23111827", pdf: "certificados/anthropic-claude.pdf", externalUrl: "https://www.anthropic.com/" },
-    { title: "Certified in Cybersecurity (CC)", issuer: "ISC2", category: "base", logo: "https://api.iconify.design/lucide/shield.svg?color=%231D4ED8", pdf: "certificados/isc2-cc.pdf", externalUrl: "https://www.isc2.org/certifications/cc" },
-    { title: "CompTIA Security+", issuer: "CompTIA", category: "security", logo: "https://api.iconify.design/simple-icons/comptia.svg?color=%23C8202F", pdf: "certificados/comptia-security-plus.pdf", externalUrl: "https://www.comptia.org/certifications/security" },
-    { title: "Kubernetes and Cloud Native Security Associate (KCSA)", issuer: "CNCF / The Linux Foundation", category: "security", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg", pdf: "certificados/kcsa.pdf", externalUrl: "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/" },
-    { title: "AWS Certified Security – Specialty", issuer: "Amazon Web Services (AWS)", category: "security", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg", pdf: "certificados/aws-security-specialty.pdf", externalUrl: "https://aws.amazon.com/certification/certified-security-specialty/" }
+    { title: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services (AWS)", category: "cloud", logo: "icones/instituicoes/aws.svg", pdf: "certificados/aws-cloud-practitioner/certificado.pdf", externalUrl: "https://aws.amazon.com/certification/certified-cloud-practitioner/" },
+    { title: "Microsoft Azure Fundamentals (AZ-900)", issuer: "Microsoft", category: "cloud", logo: "icones/instituicoes/azure.svg", pdf: "certificados/azure-az-900/certificado.pdf", externalUrl: "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/" },
+    { title: "AWS Certified AI Practitioner", issuer: "Amazon Web Services (AWS)", category: "cloud", logo: "icones/instituicoes/aws.svg", pdf: "certificados/aws-ai-practitioner/certificado.pdf", externalUrl: "https://aws.amazon.com/certification/certified-ai-practitioner/" },
+    { title: "Anthropic Claude Certification", issuer: "Anthropic", category: "base", logo: "icones/instituicoes/anthropic.svg", pdf: "certificados/anthropic-claude/certificado.pdf", externalUrl: "https://www.anthropic.com/" },
+    { title: "Certified in Cybersecurity (CC)", issuer: "ISC2", category: "base", logo: "icones/instituicoes/isc2.svg", pdf: "certificados/isc2-cc/certificado.pdf", externalUrl: "https://www.isc2.org/certifications/cc" },
+    { title: "CompTIA Security+", issuer: "CompTIA", category: "security", logo: "icones/instituicoes/comptia.svg", pdf: "certificados/comptia-security-plus/certificado.pdf", externalUrl: "https://www.comptia.org/certifications/security" },
+    { title: "Kubernetes and Cloud Native Security Associate (KCSA)", issuer: "CNCF / The Linux Foundation", category: "security", logo: "icones/instituicoes/kubernetes.svg", pdf: "certificados/kcsa/certificado.pdf", externalUrl: "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/" },
+    { title: "AWS Certified Security – Specialty", issuer: "Amazon Web Services (AWS)", category: "security", logo: "icones/instituicoes/aws.svg", pdf: "certificados/aws-security-specialty/certificado.pdf", externalUrl: "https://aws.amazon.com/certification/certified-security-specialty/" }
   ];
 
   function applyTranslations() {

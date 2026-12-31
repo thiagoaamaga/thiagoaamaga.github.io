@@ -4,7 +4,7 @@
 
   const i18n = {
     pt: {
-      hero_greeting: "Oi! Eu sou o", hero_role: "AI Cloud Security Engineer em formação",
+      hero_greeting: "Oi, eu sou o", hero_role: "AI Cloud Security Engineer em formação",
       hero_edu: "Engenharia da Computação e Inteligência Artificial — Universidade Federal de São João del-Rei (UFSJ)",
       hero_meta: "Minas Gerais, Brasil · Inglês (Avançado)",
       sec_01_eyebrow: "01 · Projetos", sec_01_title: "Projetos principais",

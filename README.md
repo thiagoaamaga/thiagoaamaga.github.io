@@ -9,9 +9,9 @@ Cada imagem, PDF e ícone tem uma pasta dedicada. Os caminhos antigos (`imagens/
 ```
 index.html                  página principal
 css/style.css               estilos (branco puro, Newsreader, azul #1D4ED8)
-js/script.js                tradução PT/EN, modais e visualizador de certificados
+js/script.js                tradução PT/EN, modais e visualizador de certificados | curriculo/curriculo.pdf     currículo em PDF (enviar aqui; botão Baixar currículo no topo)
 icones/
-  whatsapp.svg  email.svg  linkedin.svg  github.svg  lattes.svg   ícones de contato
+  email.svg  linkedin.svg  github.svg  lattes.svg   ícones de contato
   instituicoes/             ícones das instituições (um SVG por instituição)
     aws.svg  azure.svg  anthropic.svg  isc2.svg  comptia.svg
     kubernetes.svg  cisco.svg  idiomas.svg  formacao-tecnica.svg
